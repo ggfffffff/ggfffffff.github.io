@@ -1,40 +1,18 @@
 [
   {
     "organization": "Ant Group",
-    "period": "2026.09 — Present",
-    "location": "Beijing, China",
-    "role": "Multimodal Understanding Research Intern",
-    "details": [
-      { "label": "EgoMemory:", "text": "Built a long-term egocentric memory benchmark from continuous first-person video collected across 14 days, covering episodic retrieval, temporal localization, cross-day association, and long-term recall." },
-      { "label": "Research:", "text": "Exploring multimodal video understanding and long-term memory through joint modeling of vision, language, and extended temporal context." }
-    ]
+    "role": "Multimodal Understanding Research Intern"
   },
   {
     "organization": "Lenovo Research",
-    "period": "2025.05 — 2025.09",
-    "location": "Beijing, China",
-    "role": "Deep Learning Intern",
-    "details": [
-      { "label": "Gaze Interaction:", "text": "Developed implicit calibration methods for low-cost webcam eye tracking to improve robust gaze-aware interaction." },
-      { "label": "Smart Glasses:", "text": "Researched egocentric vision, reference resolution, gaze modeling, and multimodal wearable assistants." }
-    ]
+    "role": "Deep Learning Intern"
   },
   {
     "organization": "Xiaohongshu",
-    "period": "2024.11 — 2025.04",
-    "location": "Beijing, China",
-    "role": "AI Agent Intern",
-    "details": [
-      { "label": "Agent Platform:", "text": "Designed agentic workflows for enterprise algorithm development, including task orchestration, tool use, state feedback, and execution tracing." }
-    ]
+    "role": "AI Agent Intern"
   },
   {
     "organization": "Shanyu",
-    "period": "2024.06 — 2024.09",
-    "location": "Beijing, China",
-    "role": "Computer Vision Algorithm Intern",
-    "details": [
-      { "label": "Action Understanding:", "text": "Improved action detection and recognition accuracy from 87.43% to 93.92% for a multi-camera sports feedback system." }
-    ]
+    "role": "Computer Vision Algorithm Intern"
   }
 ]

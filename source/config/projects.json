@@ -1,16 +1,1 @@
-[
-  {
-    "title": "AgentCompany",
-    "meta": "Multi-Agent Collaboration",
-    "text": "A multi-agent task platform with role recommendation, task decomposition, traceable execution, group-chat collaboration, file delivery, and human-in-the-loop control through @ commands.",
-    "action": "github",
-    "link": "https://github.com/ggfffffff/AgentCompany"
-  },
-  {
-    "title": "MindGit",
-    "meta": "Human–AI Collaboration",
-    "text": "A canvas-based AI workspace that brings commit, merge, and rebase to branching thought, helping users compare alternatives, preserve context, and reuse results in long-running projects.",
-    "note": "Research prototype in development.",
-    "action": "app"
-  }
-]
+[]

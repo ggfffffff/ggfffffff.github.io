@@ -1,5 +1,5 @@
 import React, { useEffect, useState } from "react";
-import { Award, GraduationCap, BookOpen, BriefcaseBusiness, FolderKanban, Moon, Newspaper, Sun, UserRound } from "lucide-react";
+import { Award, GraduationCap, BookOpen, BriefcaseBusiness, Moon, Newspaper, Sun, UserRound } from "lucide-react";
 import "../css/Header.css";
 import { hero, education, awards, isSectionVisible } from "../siteConfig";
 import recommendations from "../../config/paper-recommendations.json";
@@ -20,7 +20,6 @@ const NAV = [
   { id: "experience", label: "Experience", icon: BriefcaseBusiness },
   ...(isSectionVisible(education) ? [{ id: "education", label: "Education", icon: GraduationCap }] : []),
   ...(isSectionVisible(awards) ? [{ id: "awards", label: "Awards", icon: Award }] : []),
-  { id: "projects", label: "Projects", icon: FolderKanban },
   ...(isDailyPapersVisible(recommendations) ? [{ id: "daily-papers", label: "Trends", icon: DailyPaperIcon }] : []),
 ];
 

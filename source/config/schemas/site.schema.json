@@ -61,7 +61,7 @@
       }
     },
     "about": {
-      "type": "object", "additionalProperties": false, "required": ["paragraphs", "quote"],
+      "type": "object", "additionalProperties": false, "required": ["paragraphs"],
       "properties": {
         "paragraphs": { "type": "array", "items": { "$ref": "#/$defs/segments" } },
         "quote": { "type": "object", "additionalProperties": false, "required": ["text", "author"], "properties": { "text": { "$ref": "#/$defs/text" }, "author": { "$ref": "#/$defs/text" } } }
@@ -85,7 +85,7 @@
       }
     } },
     "experience": { "type": "array", "items": {
-      "type": "object", "additionalProperties": false, "required": ["organization", "period", "location", "role", "details"],
+      "type": "object", "additionalProperties": false, "required": ["organization", "role"],
       "properties": {
         "organization": { "$ref": "#/$defs/text" }, "logo": { "$ref": "#/$defs/asset" }, "period": { "$ref": "#/$defs/text" }, "location": { "$ref": "#/$defs/text" }, "role": { "$ref": "#/$defs/text" },
         "details": { "type": "array", "items": { "type": "object", "additionalProperties": false, "required": ["label", "text"], "properties": { "label": { "$ref": "#/$defs/text" }, "text": { "$ref": "#/$defs/text" } } } }

@@ -108,8 +108,8 @@ export default function Projects() {
         ))}
       </div>
       <DailyPapers />
-      <div className="card-title portfolio-progress-title">Research in Progress</div>
-      <p className="portfolio-progress-text">I am currently developing EgoMemory and studying proactive, memory-augmented multimodal agents.</p>
+      <div className="card-title portfolio-progress-title"></div>
+      <p className="portfolio-progress-text"></p>
     </section>
   );
 }

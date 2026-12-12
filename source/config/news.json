@@ -2,33 +2,77 @@
   {
     "date": "2026.11",
     "segments": [
-      { "text": "Released " },
-      { "text": "SleuthVLM", "href": "https://arxiv.org/abs/2611.06083", "strong": true },
-      { "text": ", an agentic approach to omni video understanding without direct audio input." }
+      {
+        "text": "🔎 "
+      },
+      {
+        "text": "Released "
+      },
+      {
+        "text": "SleuthVLM",
+        "href": "https://arxiv.org/abs/2611.06083",
+        "strong": true
+      },
+      {
+        "text": ", an agentic approach to omni video understanding without direct audio input."
+      }
     ]
   },
   {
     "date": "2026.10",
     "segments": [
-      { "text": "Presented our first-author paper " },
-      { "text": "User Attention Is All chatLLMs Need", "href": "https://hcirxiv.org/2026.uist.105/", "strong": true },
-      { "text": " at UIST 2026." }
+      {
+        "text": "🎉 "
+      },
+      {
+        "text": "Presented our first-author paper "
+      },
+      {
+        "text": "User Attention Is All chatLLMs Need",
+        "href": "https://hcirxiv.org/2026.uist.105/",
+        "strong": true
+      },
+      {
+        "text": " at UIST 2026."
+      }
     ]
   },
   {
     "date": "2026.05",
     "segments": [
-      { "text": "Released " },
-      { "text": "EgoIntrospect", "href": "https://arxiv.org/abs/2605.17262", "strong": true },
-      { "text": ", a dataset and benchmark for user-centric internal state reasoning." }
+      {
+        "text": "👀 "
+      },
+      {
+        "text": "Released "
+      },
+      {
+        "text": "EgoIntrospect",
+        "href": "https://arxiv.org/abs/2605.17262",
+        "strong": true
+      },
+      {
+        "text": ", a dataset and benchmark for user-centric internal state reasoning."
+      }
     ]
   },
   {
     "date": "2025.10",
     "segments": [
-      { "text": "Released " },
-      { "text": "ECVL-ROUTER", "href": "https://arxiv.org/abs/2510.27256", "strong": true },
-      { "text": " for scenario-aware vision-language model routing." }
+      {
+        "text": "🚀 "
+      },
+      {
+        "text": "Released "
+      },
+      {
+        "text": "ECVL-ROUTER",
+        "href": "https://arxiv.org/abs/2510.27256",
+        "strong": true
+      },
+      {
+        "text": " for scenario-aware vision-language model routing."
+      }
     ]
   }
 ]

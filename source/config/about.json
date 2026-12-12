@@ -1,20 +1,35 @@
 {
   "paragraphs": [
     [
-      { "text": "Hi, I'm " },
-      { "text": "Fangfei Gou", "strong": true },
-      { "text": ", a master's researcher at " },
-      { "text": "Tsinghua University PILab", "strong": true },
-      { "text": ", advised by Prof. Yuanchun Shi and Prof. Yuntao Wang. My research lies at the intersection of " },
-      { "text": "multimodal agents, agent memory, egocentric intelligence, and human–AI interaction", "strong": true },
-      { "text": "." }
+      {
+        "text": "Hi, I'm "
+      },
+      {
+        "text": "Fangfei Gou",
+        "strong": true
+      },
+      {
+        "text": ", a master's researcher at "
+      },
+      {
+        "text": "Tsinghua University PILab",
+        "strong": true
+      },
+      {
+        "text": ", advised by Prof. Yuanchun Shi and Prof. Yuntao Wang. My research lies at the intersection of "
+      },
+      {
+        "text": "multimodal agents, agent memory, egocentric intelligence, and human–AI interaction",
+        "strong": true
+      },
+      {
+        "text": "."
+      }
     ],
     [
-      { "text": "I am interested in agents that can learn from continuous real-world signals, form useful long-term memories, and assist people proactively while preserving human attention and control. I also enjoy turning research questions into datasets, benchmarks, and working systems." }
+      {
+        "text": "I am interested in agents that can learn from continuous real-world signals, form useful long-term memories, and assist people proactively while preserving human attention and control. I also enjoy turning research questions into datasets, benchmarks, and working systems."
+      }
     ]
-  ],
-  "quote": {
-    "text": "Build agents that understand not only the current prompt, but the person and context behind it.",
-    "author": "Research vision"
-  }
+  ]
 }

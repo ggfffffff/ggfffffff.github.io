@@ -43,7 +43,7 @@
 }
 /* Name / logo */
 .header-name .name-main {
-    font-family: 'Sigmar One', serif;
+    font-family: "Helvetica Neue", Arial, sans-serif;
     /*font-family: 'Playfair Display', serif;*/
 
     font-style: italic;

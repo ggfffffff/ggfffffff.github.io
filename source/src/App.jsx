@@ -7,7 +7,7 @@ import Footer from './components/Footer';
 import './App.css';
 import "./css/Typography.css";
 import News from "./components/News.jsx";
-import Projects from "./components/Projects.jsx";
+
 import AcademicBackground from "./components/AcademicBackground.jsx";
 
 function App() {
@@ -25,7 +25,7 @@ function App() {
                         <Publications />
                         <Experience />
                         <AcademicBackground />
-                        <Projects />
+
                     </div>
                 </div>
             </div>

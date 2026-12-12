@@ -5,6 +5,18 @@ strong{
     color: var(--theme-text-color);
     font-weight: bolder;
     font-size: 1.4rem;
-    font-family: 'Sigmar One', serif;
+    font-family: "Helvetica Neue", Arial, sans-serif;
     /*margin-top: 1rem;*/
 }
+
+.meta-name { letter-spacing: -0.035em; }
+.card-title { letter-spacing: -0.025em; font-weight: 700; }
+.card-title::after { content: ""; display: block; width: 28px; height: 3px; margin-top: 6px; border-radius: 3px; background: #ef8c72; }
+.publication-cover span { font-family: "Helvetica Neue", Arial, sans-serif; }
+.experience-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 14px; }
+.experience-summary { display: flex; align-items: center; gap: 12px; padding: 18px; border: 1px solid var(--theme-color-pale); border-radius: 14px; background: var(--theme-color-surface-soft); }
+.experience-summary h3 { margin: 0; font-size: .95rem; }
+.experience-summary p { margin: 5px 0 0; color: var(--page-muted); font-size: .8rem; }
+.experience-initial { color: var(--theme-text-color); font-size: 1.4rem; font-weight: 700; }
+:root[data-theme="dark"] { --theme-text-color: #77d6ce; --theme-color: #77d6ce; --theme-color-hover: #ffb39c; --theme-color-surface-soft: #202e32; --theme-color-pale: #345252; }
+@media (max-width: 600px) { .experience-grid { grid-template-columns: 1fr; } }

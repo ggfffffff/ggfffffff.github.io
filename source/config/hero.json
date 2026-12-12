@@ -17,13 +17,7 @@
       "text": "Human–AI Interaction Researcher"
     }
   ],
-  "primaryLinks": [
-    {
-      "label": "Curriculum Vitae",
-      "asset": "assets/fangfei-gou-cv-zh.pdf",
-      "preview": "pdf"
-    }
-  ],
+  "primaryLinks": [],
   "socialLinks": [
     {
       "label": "Email",
@@ -39,6 +33,11 @@
       "label": "Google Scholar",
       "icon": "scholar",
       "url": "https://scholar.google.com/citations?hl=en&user=4AdmcM4AAAAJ&view_op=list_works&sortby=pubdate"
+    },
+    {
+      "label": "LinkedIn",
+      "icon": "linkedin",
+      "url": "https://www.linkedin.com/in/fangfei-gou-213642453/"
     }
   ]
 }
