@@ -2,6 +2,7 @@ import { StrictMode } from 'react'
 import { createRoot } from 'react-dom/client'
 import './index.css'
 import App from './App.jsx'
+import './academic.css'
 import { applyTheme } from './siteConfig.js'
 
 // Reload starts at the top; ordinary visits retain anchor navigation.

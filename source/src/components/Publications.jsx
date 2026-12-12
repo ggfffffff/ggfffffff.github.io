@@ -59,9 +59,10 @@ export default function Publications() {
           const citationCount = resolveCitationCount(paper.title, citationMap);
           return (
           <article className="publication-card" id={paper.id} key={paper.id}>
+            <div className="paper-teaser"><span className="paper-badge">{paper.venue.replace("'26", "2026").replace("'25", "2025")}</span>
             {paper.image ? <img className="publication-image" src={paper.image} alt={`${paper.title} — overview figure`} loading="lazy" decoding="async" /> :
               <div className="publication-image publication-cover" aria-hidden="true"><span>{paper.id.replaceAll("-", " ")}</span><small>{paper.tags[0]}</small></div>}
-            <div className="publication-content">
+            </div><div className="publication-content">
               <div className="publication-venue">
                 <span className={`venue-tag ${paper.venueType}`}>{paper.venue}</span>
                 {paper.ccf && <span className="venue-tag ccf">{paper.ccf}</span>}
