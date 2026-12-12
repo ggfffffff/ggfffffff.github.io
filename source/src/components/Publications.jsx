@@ -88,7 +88,7 @@ export default function Publications() {
                 <a href={paper.link} target="_blank" rel="noreferrer"><AiOutlineFileText aria-hidden="true" />Paper</a>
                 <button className={`publication-cite${copiedPaper === paper.id ? " is-copied" : ""}`} type="button" onClick={(event) => copyCitation(paper, event)}>
                   {copiedPaper === paper.id ? <AiOutlineCheck aria-hidden="true" /> : <AiOutlineCopy aria-hidden="true" />}
-                  {copiedPaper === paper.id ? "Copied" : "BibTeX"}
+                  {copiedPaper === paper.id ? "Copied" : "Cite"}
                 </button>
                 <span className="publication-citation-preview">{paper.citation}</span>
               </div>

@@ -1,15 +1,15 @@
 {
   /* Theme palette. Keep these values coordinated when creating a new theme. */
-  "--theme-color": "#087f8c", /* Primary theme color for navigation indicators, accent lines, and decorations. */
+  "--theme-color": "#043361", /* Primary theme color for navigation indicators, accent lines, and decorations. */
   "--theme-text-color": "var(--theme-color)", /* Theme text color for headings, links, and emphasized text. */
-  "--theme-color-hover": "#d6533d", /* General hover color for themed elements. */
-  "--theme-color-soft": "#36a6a5", /* Soft theme color for icons, venue tags, and secondary accents. */
+  "--theme-color-hover": "#006699", /* General hover color for themed elements. */
+  "--theme-color-soft": "#3399cc", /* Soft theme color for icons, venue tags, and secondary accents. */
   "--theme-color-pale": "#b7dedc", /* Pale theme color for timelines, dates, and subtle borders. */
   "--theme-color-border": "#75bdb7", /* Interactive theme border used for hover and focus states. */
   "--theme-color-surface": "#edf9f7", /* Light theme surface for tags and supporting information. */
   "--theme-color-surface-soft": "#f5fbfa", /* Softer theme surface for year labels and hover states. */
   "--theme-color-surface-strong": "#e1f4ef", /* Stronger theme surface for project category labels. */
   "--theme-color-translucent": "rgba(8, 127, 140, 0.2)", /* Translucent theme color for light borders and overlays. */
-  "--theme-action-color": "#087f8c", /* Background color for primary action buttons. */
-  "--theme-action-hover": "#d6533d" /* Hover background color for primary action buttons. */
+  "--theme-action-color": "#043361", /* Background color for primary action buttons. */
+  "--theme-action-hover": "#006699" /* Hover background color for primary action buttons. */
 }
