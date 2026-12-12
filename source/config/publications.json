@@ -25,7 +25,7 @@
       "Proactive AI"
     ],
     "link": "https://hcirxiv.org/2026.uist.105/",
-    "citation": "F. Gou, Y. Wang, X. Tian, and Y. Shi, “User Attention Is All chatLLMs Need: Proactive Intervention Against Attention Drift While Waiting for chatLLMs,” in Proceedings of UIST, 2026.",
+    "citation": "Fangfei Gou, Yuntao Wang, Xingjian Tian, and Yuanchun Shi. “User Attention Is All chatLLMs Need: Proactive Intervention Against Attention Drift While Waiting for chatLLMs.” Proceedings of UIST, 2026. doi:10.1145/3830398.3830580.",
     "image": "assets/publications/user-attention-teaser.png"
   },
   {
@@ -34,14 +34,56 @@
     "abstract": "SleuthVLM is an agent harness built on a vision-language model that never hears audio directly: speech is transcribed into text and the model sleuths the video through an adaptive workflow.",
     "authors": [
       {
-        "text": "Penghao Wu, "
+        "text": "Peiran Wu"
+      },
+      {
+        "text": ", "
       },
       {
         "text": "Fangfei Gou",
         "strong": true
       },
       {
-        "text": ", Ziqi Mu, Chongyang Zhang, Jing Liu, Wenhao Wang, Yuntao Wang, Yuanchun Shi, and Jing Shao"
+        "text": ", "
+      },
+      {
+        "text": "Zhaoxi Mu"
+      },
+      {
+        "text": ", "
+      },
+      {
+        "text": "Changhao Zhang"
+      },
+      {
+        "text": ", "
+      },
+      {
+        "text": "Jian Liu"
+      },
+      {
+        "text": ", "
+      },
+      {
+        "text": "Weiqiang Wang"
+      },
+      {
+        "text": ", "
+      },
+      {
+        "text": "Yuntao Wang"
+      },
+      {
+        "text": ", "
+      },
+      {
+        "text": "Yuanchun Shi"
+      },
+      {
+        "text": ", and "
+      },
+      {
+        "text": "Junxiao Shen"
       }
     ],
     "venue": "arXiv '26",
@@ -53,7 +95,7 @@
     ],
     "link": "https://arxiv.org/pdf/2611.06083",
     "pdfUrl": "https://arxiv.org/pdf/2611.06083",
-    "citation": "P. Wu, F. Gou, Z. Mu, et al., “SleuthVLM: Do We Really Need Audio-in-Video for Omni Video Understanding?,” arXiv preprint arXiv:2611.06083, 2026.",
+    "citation": "Peiran Wu, Fangfei Gou, Zhaoxi Mu, Changhao Zhang, Jian Liu, Weiqiang Wang, Yuntao Wang, Yuanchun Shi, and Junxiao Shen. “SleuthVLM: Do We Really Need Audio-in-Video for Omni Video Understanding?.” arXiv:2611.06083, 2026.",
     "image": "assets/publications/sleuthvlm.png"
   },
   {
@@ -62,14 +104,152 @@
     "abstract": "EgoIntrospect is an egocentric dataset captured in user-driven scenarios with self-annotations that explicitly reveal users' interactive intentions with AI assistants. The benchmark evaluates how well multimodal models infer internal states from real-world first-person data.",
     "authors": [
       {
-        "text": "Zixuan Wang, Chengzhi Liu, Ezra Tjitrahardja, Yuting Wang, Boris Pavlov, "
+        "text": "Zeyu Wang"
+      },
+      {
+        "text": ", "
+      },
+      {
+        "text": "Chang Liu"
+      },
+      {
+        "text": ", "
+      },
+      {
+        "text": "Eduardus Tjitrahardja"
+      },
+      {
+        "text": ", "
+      },
+      {
+        "text": "Yuntao Wang"
+      },
+      {
+        "text": ", "
+      },
+      {
+        "text": "Borislav Pavlov"
+      },
+      {
+        "text": ", "
       },
       {
         "text": "Fangfei Gou",
         "strong": true
       },
       {
-        "text": ", et al."
+        "text": ", "
+      },
+      {
+        "text": "Jose Manuel Davila"
+      },
+      {
+        "text": ", "
+      },
+      {
+        "text": "Dai Shi"
+      },
+      {
+        "text": ", "
+      },
+      {
+        "text": "Ran Xu"
+      },
+      {
+        "text": ", "
+      },
+      {
+        "text": "Yue Pan"
+      },
+      {
+        "text": ", "
+      },
+      {
+        "text": "Jiayi Tan"
+      },
+      {
+        "text": ", "
+      },
+      {
+        "text": "Shuting Chang"
+      },
+      {
+        "text": ", "
+      },
+      {
+        "text": "Qi Wang"
+      },
+      {
+        "text": ", "
+      },
+      {
+        "text": "Jinzhao Li"
+      },
+      {
+        "text": ", "
+      },
+      {
+        "text": "Jiacheng Hua"
+      },
+      {
+        "text": ", "
+      },
+      {
+        "text": "Yifei Huang"
+      },
+      {
+        "text": ", "
+      },
+      {
+        "text": "Jingwei Sun"
+      },
+      {
+        "text": ", "
+      },
+      {
+        "text": "Yu Zhang"
+      },
+      {
+        "text": ", "
+      },
+      {
+        "text": "Liuxin Zhang"
+      },
+      {
+        "text": ", "
+      },
+      {
+        "text": "Guocai Yao"
+      },
+      {
+        "text": ", "
+      },
+      {
+        "text": "Jia Jia"
+      },
+      {
+        "text": ", "
+      },
+      {
+        "text": "Yin Li"
+      },
+      {
+        "text": ", "
+      },
+      {
+        "text": "Qianying Wang"
+      },
+      {
+        "text": ", "
+      },
+      {
+        "text": "Yuanchun Shi"
+      },
+      {
+        "text": ", and "
+      },
+      {
+        "text": "Miao Liu"
       }
     ],
     "venue": "arXiv '26",
@@ -81,7 +261,7 @@
     ],
     "link": "https://arxiv.org/pdf/2605.17262",
     "pdfUrl": "https://arxiv.org/pdf/2605.17262",
-    "citation": "Z. Wang, C. Liu, E. Tjitrahardja, et al., “EgoIntrospect: An Egocentric Dataset and Benchmark for User-Centric Internal State Reasoning,” arXiv preprint arXiv:2605.17262, 2026.",
+    "citation": "Zeyu Wang, Chang Liu, Eduardus Tjitrahardja, Yuntao Wang, Borislav Pavlov, Fangfei Gou, Jose Manuel Davila, Dai Shi, Ran Xu, Yue Pan, Jiayi Tan, Shuting Chang, Qi Wang, Jinzhao Li, Jiacheng Hua, Yifei Huang, Jingwei Sun, Yu Zhang, Liuxin Zhang, Guocai Yao, Jia Jia, Yin Li, Qianying Wang, Yuanchun Shi, and Miao Liu. “EgoIntrospect: An Egocentric Dataset and Benchmark for User-Centric Internal State Reasoning.” arXiv:2605.17262, 2026.",
     "image": "assets/publications/egointrospect.png"
   },
   {
@@ -109,7 +289,7 @@
     ],
     "link": "https://arxiv.org/pdf/2510.27256",
     "pdfUrl": "https://arxiv.org/pdf/2510.27256",
-    "citation": "X. Tang, Y. Han, F. Gou, et al., “ECVL-ROUTER: Scenario-Aware Routing for Vision-Language Models,” arXiv preprint arXiv:2510.27256, 2025.",
+    "citation": "Xin Tang, Youfang Han, Fangfei Gou, Wei Zhao, Xin Meng, Yang Yu, Jinguo Zhang, Yuanchun Shi, Yuntao Wang, and Tengxiang Zhang. “ECVL-ROUTER: Scenario-Aware Routing for Vision-Language Models.” arXiv:2510.27256, 2025.",
     "image": "assets/publications/ecvl-router.png"
   },
   {
@@ -135,7 +315,7 @@
       "Stereoscopic Displays"
     ],
     "link": "https://hcirxiv.org/2026.chi-ea.611/",
-    "citation": "X. Tian, L. Sheng, X. Zhang, X. Chen, F. Gou, et al., “3D-MAGIC: Expanding MAGIC Pointing to Stereoscopic Displays,” in CHI Conference Extended Abstracts, 2026.",
+    "citation": "Xingjian Tian, Lily Sheng, Xiyuxing Zhang, Xingru Chen, Fangfei Gou, Zhenzhou Zhang, Wanjun Lv, Liuxin Zhang, Yuntao Wang, and Yuanchun Shi. “3D-MAGIC: Expanding MAGIC Pointing to Stereoscopic Displays.” CHI Conference Extended Abstracts, 2026. doi:10.1145/3772363.3798896.",
     "image": "assets/publications/3d-magic.jpg"
   }
 ]
