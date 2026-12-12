@@ -1,3 +1,4 @@
+import LinkedText from "./LinkedText";
 import React from "react";
 import { Quote } from "lucide-react";
 import "../css/About.css";
@@ -22,8 +23,8 @@ export default function About() {
       <div className="intro-text">
         {about.paragraphs.map((paragraph, paragraphIndex) => <React.Fragment key={paragraphIndex}>
           {paragraph.map((segment, segmentIndex) => segment.strong
-            ? <strong key={segmentIndex}>{segment.text}</strong>
-            : <React.Fragment key={segmentIndex}>{segment.text}</React.Fragment>)}
+            ? <strong key={segmentIndex}>{<LinkedText>{segment.text}</LinkedText>}</strong>
+            : <React.Fragment key={segmentIndex}>{<LinkedText>{segment.text}</LinkedText>}</React.Fragment>)}
           {paragraphIndex < about.paragraphs.length - 1 && <><br /><br /></>}
         </React.Fragment>)}
         {about.quote && <InfoCallout icon={Quote} footer={about.quote.author} variant="quote">

@@ -49,3 +49,6 @@ body { font-size: 16px; line-height: 1.5; }
 .App .academic-subtitle, .App .academic-description { margin: 4px 0 0; }
 .App .academic-location { display: block; margin-top: 4px; color: var(--page-muted); }
 @media(max-width: 760px) { .App { --section-gap: 36px; } }
+
+.App .context-link { color: #3399cc; font-weight: inherit; text-decoration: none; }
+.App .context-link:hover, .App .context-link:focus-visible { color: #006699; text-decoration: underline; text-underline-offset: 3px; }

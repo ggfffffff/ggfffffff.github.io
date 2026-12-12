@@ -1,3 +1,4 @@
+import LinkedText from "./LinkedText";
 import React from "react";
 import "../css/News.css";
 import { newsItems } from "../siteConfig";
@@ -6,8 +7,8 @@ function NewsSegment({ segment }) {
   if (segment.href) {
     return <a className="news-ref" href={segment.href} target="_blank" rel="noreferrer">{segment.text}</a>;
   }
-  if (segment.strong) return <strong className="news-ref">{segment.text}</strong>;
-  return segment.text;
+  if (segment.strong) return <strong className="news-ref">{<LinkedText>{segment.text}</LinkedText>}</strong>;
+  return <LinkedText>{segment.text}</LinkedText>;
 }
 
 export default function News() {
