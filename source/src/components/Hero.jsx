@@ -30,7 +30,7 @@ export default function Hero() {
     <div className="hero-grid"><div className="hero-left">
       <img src={hero.profileImage} alt={hero.name} className="profile-pic" draggable={false} fetchPriority="high" />
       <div className="hero-meta">
-        <div className="meta-name">{hero.name}</div><div>{hero.title}</div>
+        <div className="meta-name">{hero.name}</div><div className="profile-title">{hero.title.split("\n").map(line => <div key={line}>{line}</div>)}</div>
         <div className="meta-description">
           {hero.descriptions.map((item) => {
             const Icon = descriptionIcons[item.icon];
