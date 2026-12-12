@@ -59,7 +59,7 @@ export default function Publications() {
           const citationCount = resolveCitationCount(paper.title, citationMap);
           return (
           <article className="publication-card" id={paper.id} key={paper.id}>
-            {paper.image ? <img className="publication-image" src={paper.image} alt="" loading="lazy" decoding="async" /> :
+            {paper.image ? <img className="publication-image" src={paper.image} alt={`${paper.title} — overview figure`} loading="lazy" decoding="async" /> :
               <div className="publication-image publication-cover" aria-hidden="true"><span>{paper.id.replaceAll("-", " ")}</span><small>{paper.tags[0]}</small></div>}
             <div className="publication-content">
               <div className="publication-venue">
@@ -83,12 +83,12 @@ export default function Publications() {
                   {paper.authorTag && <span className={`publication-author-tag is-${paper.authorTag.type}`}>{paper.authorTag.type === "rank" && <span className="challenge-trophy" aria-hidden="true">🏆</span>}{paper.authorTag.label}</span>}
                 </div>
               </div>
-              <div className="publication-tags">{paper.tags.map((tag) => <span className="tag-item-show" key={tag}>{tag}</span>)}</div>
+              <div className="publication-tags"></div>
               <div className="publication-links">
                 <a href={paper.link} target="_blank" rel="noreferrer"><AiOutlineFileText aria-hidden="true" />Paper</a>
                 <button className={`publication-cite${copiedPaper === paper.id ? " is-copied" : ""}`} type="button" onClick={(event) => copyCitation(paper, event)}>
                   {copiedPaper === paper.id ? <AiOutlineCheck aria-hidden="true" /> : <AiOutlineCopy aria-hidden="true" />}
-                  {copiedPaper === paper.id ? "Copied" : "Cite"}
+                  {copiedPaper === paper.id ? "Copied" : "BibTeX"}
                 </button>
                 <span className="publication-citation-preview">{paper.citation}</span>
               </div>

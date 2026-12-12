@@ -20,3 +20,28 @@ strong{
 .experience-initial { color: var(--theme-text-color); font-size: 1.4rem; font-weight: 700; }
 :root[data-theme="dark"] { --theme-text-color: #77d6ce; --theme-color: #77d6ce; --theme-color-hover: #ffb39c; --theme-color-surface-soft: #202e32; --theme-color-pale: #345252; }
 @media (max-width: 600px) { .experience-grid { grid-template-columns: 1fr; } }
+
+/* Quiet academic typography and compact illustrated publication rows. */
+:root { --theme-color: #043361; --theme-text-color: #043361; --theme-color-hover: #006699; --theme-color-soft: #337fa5; --page-text: #595959; }
+body, .App, .intro-text, .meta-name, .card-title, .header-name, .publication-title, .publication-cover span { font-family: "Crimson Pro", Georgia, "Times New Roman", serif; }
+body { font-size: 17px; line-height: 1.5; }
+.card-title { font-size: 26px; font-weight: 600; }
+.card-title::after { display: none; }
+.meta-name { color: var(--theme-text-color); font-weight: 600; letter-spacing: -.02em; }
+a, .publication-title, .publication-abstract-trigger { color: #3399cc; }
+.publications-list { gap: 28px; border: 0; }
+.publication-card { display: grid; grid-template-columns: 200px minmax(0, 1fr); gap: 24px; border: 0; padding: 0; align-items: center; }
+.publication-image { width: 200px; height: 140px; margin: 0; border: 1px solid #edf0f3; border-radius: 5px; object-fit: contain; background: white; }
+.publication-content { min-height: 0; }
+.publication-title { font-size: 19px; font-weight: 600; line-height: 1.22; margin: 5px 0; }
+.publication-authors { font-size: 15px; line-height: 1.4; color: var(--page-text); }
+.publication-authors strong { color: var(--page-text); font-weight: 700; text-decoration: underline; text-underline-offset: 3px; }
+.publication-tags, .publication-author-tags, .publication-citation-preview { display: none; }
+.venue-tag { border-radius: 3px; background: #043361; font-size: 12px; font-family: Arial, sans-serif; padding: 3px 7px; }
+.publication-links { margin-top: 8px; gap: 8px; }
+.publication-links a, .publication-links button { border: 1px solid #9db5c7; border-radius: 3px; background: transparent; padding: 2px 7px; font-size: 13px; color: var(--theme-text-color); box-shadow: none; }
+.news-list { border: 0; background: transparent; padding: 0; }
+.news-list li { border: 0; font-size: 16px; padding: 5px 0; }
+.news-ref { color: #3399cc; }
+.experience-summary { background: transparent; border-color: #e4e9ed; }
+@media(max-width: 640px) { .publication-card { grid-template-columns: 1fr; gap: 12px; } .publication-image { width: 100%; height: auto; max-height: 230px; } }
