@@ -29,3 +29,23 @@ body { font-size: 16px; line-height: 1.5; }
 @media (max-width: 1060px) { .App .main-layout { margin: 90px 28px 0; grid-template-columns: 200px minmax(0, 1fr); gap: 40px; } .App .left-hero { width: 200px; } }
 @media (max-width: 760px) { .App .main-layout { display: block; margin: 28px 22px; } .App .left-hero { position: static; width: 100%; margin-bottom: 32px; } .App .publication-card { grid-template-columns: 155px minmax(0, 1fr); gap: 20px; } .App .paper-teaser, .App .publication-image { width: 155px; } }
 @media (max-width: 480px) { .App .publication-card { grid-template-columns: 1fr; gap: 14px; } .App .paper-teaser, .App .publication-image { width: 220px; } .App .publication-image { height: 145px; } }
+
+/* Shared spacing and lightweight education records. */
+.App { --section-gap: 44px; --heading-gap: 18px; --item-gap: 24px; }
+.App .content-shell { display: flex; flex-direction: column; gap: var(--section-gap); }
+.App .content-shell > section { margin: 0; padding: 0; }
+.App .content-shell .card-title { margin: 0 0 var(--heading-gap); line-height: 1.2; }
+.App .publications-list, .App .education-path { gap: var(--item-gap); padding: 0; margin: 0; }
+.App #news .news-list { display: grid; gap: 12px; }
+.App #news .news-list li { padding: 0; }
+.App .publication-image { height: auto; max-height: none; aspect-ratio: auto; padding: 0; }
+.App .paper-teaser { padding-top: 8px; }
+.App .paper-badge { top: -4px; }
+.App .education-path .academic-item { display: block; border: none; border-radius: 0; background: transparent; padding: 0; }
+.App .school-emblem { display: none; }
+.App .academic-item-heading h3 { font-family: 'Crimson Pro', Georgia, serif; color: var(--theme-text-color); font-size: 18px; font-weight: 600; line-height: 1.4; }
+.App .education-meta { margin-top: 4px; gap: 12px; }
+.App .education-degree, .App .education-period, .App .academic-subtitle, .App .academic-description, .App .academic-location { font-family: 'Crimson Pro', Georgia, serif; color: var(--page-text); font-size: 16px; line-height: 1.5; }
+.App .academic-subtitle, .App .academic-description { margin: 4px 0 0; }
+.App .academic-location { display: block; margin-top: 4px; color: var(--page-muted); }
+@media(max-width: 760px) { .App { --section-gap: 36px; } }

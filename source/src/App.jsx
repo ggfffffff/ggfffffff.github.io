@@ -2,7 +2,7 @@ import Header from './components/Header';
 import Hero from './components/Hero';
 import About from './components/About';
 import Publications from './components/Publications';
-import Experience from './components/Experience';
+
 import Footer from './components/Footer';
 import './App.css';
 import "./css/Typography.css";
@@ -23,7 +23,7 @@ function App() {
                         <About />
                         <News />
                         <Publications />
-                        <Experience />
+
                         <AcademicBackground />
 
                     </div>

@@ -26,7 +26,7 @@
     ],
     "link": "https://hcirxiv.org/2026.uist.105/",
     "citation": "F. Gou, Y. Wang, X. Tian, and Y. Shi, “User Attention Is All chatLLMs Need: Proactive Intervention Against Attention Drift While Waiting for chatLLMs,” in Proceedings of UIST, 2026.",
-    "image": "assets/publications/user-attention.jpg"
+    "image": "assets/publications/user-attention-teaser.png"
   },
   {
     "id": "sleuthvlm",
