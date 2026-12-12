@@ -1,0 +1,44 @@
+{
+  "name": "Fangfei Gou",
+  "title": "Master's Researcher · Tsinghua PILab",
+  "profileImage": "assets/fangfei-gou-square.jpg",
+  "brandLogo": "assets/fangfei-logo.svg",
+  "descriptions": [
+    {
+      "icon": "openai",
+      "text": "Multimodal Agents & Agent Memory"
+    },
+    {
+      "icon": "sparkles",
+      "text": "Egocentric Intelligence & Wearables"
+    },
+    {
+      "icon": "camera",
+      "text": "Human–AI Interaction Researcher"
+    }
+  ],
+  "primaryLinks": [
+    {
+      "label": "Curriculum Vitae",
+      "asset": "assets/fangfei-gou-cv-zh.pdf",
+      "preview": "pdf"
+    }
+  ],
+  "socialLinks": [
+    {
+      "label": "Email",
+      "icon": "email",
+      "url": "mailto:gff21@mails.tsinghua.edu.cn"
+    },
+    {
+      "label": "GitHub",
+      "icon": "github",
+      "url": "https://github.com/ggfffffff"
+    },
+    {
+      "label": "Google Scholar",
+      "icon": "scholar",
+      "url": "https://scholar.google.com/citations?hl=en&user=4AdmcM4AAAAJ&view_op=list_works&sortby=pubdate"
+    }
+  ]
+}

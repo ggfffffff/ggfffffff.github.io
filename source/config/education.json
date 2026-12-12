@@ -1,0 +1,20 @@
+{
+  "enabled": true,
+  "items": [
+    {
+      "institution": "Tsinghua University · PILab",
+      "degree": "Master's Degree",
+      "field": "Multimodal agents, agent memory, and wearable intelligence · GPA 4.0/4.0",
+      "period": "2025 – 2028",
+      "location": "Beijing, China",
+      "description": "Advised by Prof. Yuanchun Shi and Prof. Yuntao Wang."
+    },
+    {
+      "institution": "Tsinghua University · School of Software",
+      "degree": "Bachelor of Engineering",
+      "field": "Software Engineering · GPA 3.72/4.0",
+      "period": "2021 – 2025",
+      "location": "Beijing, China"
+    }
+  ]
+}

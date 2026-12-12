@@ -1,0 +1,80 @@
+[
+  {
+    "id": "user-attention",
+    "title": "User Attention Is All chatLLMs Need: Proactive Intervention Against Attention Drift While Waiting for chatLLMs",
+    "abstract": "Waiting for chatLLM responses can trigger attention drift. We characterize this vulnerability and introduce Q2Focus, a proactive, low-friction intervention that presents task-relevant micro-questions during generation. A 14-day study shows that the design reduces drift while improving task performance without increasing reported cognitive demand.",
+    "authors": [
+      { "text": "Fangfei Gou", "strong": true },
+      { "text": ", Yuntao Wang, Xingjian Tian, and Yuanchun Shi" }
+    ],
+    "authorTag": { "label": "First Author", "type": "rank" },
+    "venue": "UIST '26",
+    "ccf": "CCF A",
+    "venueType": "conference",
+    "tags": ["Human–AI Interaction", "LLM Agent", "Proactive AI"],
+    "link": "https://hcirxiv.org/2026.uist.105/",
+    "citation": "F. Gou, Y. Wang, X. Tian, and Y. Shi, “User Attention Is All chatLLMs Need: Proactive Intervention Against Attention Drift While Waiting for chatLLMs,” in Proceedings of UIST, 2026."
+  },
+  {
+    "id": "sleuthvlm",
+    "title": "SleuthVLM: Do We Really Need Audio-in-Video for Omni Video Understanding?",
+    "abstract": "SleuthVLM is an agent harness built on a vision-language model that never hears audio directly: speech is transcribed into text and the model sleuths the video through an adaptive workflow.",
+    "authors": [
+      { "text": "Penghao Wu, " },
+      { "text": "Fangfei Gou", "strong": true },
+      { "text": ", Ziqi Mu, Chongyang Zhang, Jing Liu, Wenhao Wang, Yuntao Wang, Yuanchun Shi, and Jing Shao" }
+    ],
+    "venue": "Preprint '26",
+    "venueType": "preprint",
+    "tags": ["Video Understanding", "VLM Agent", "Multimodal Reasoning"],
+    "link": "https://arxiv.org/pdf/2611.06083",
+    "pdfUrl": "https://arxiv.org/pdf/2611.06083",
+    "citation": "P. Wu, F. Gou, Z. Mu, et al., “SleuthVLM: Do We Really Need Audio-in-Video for Omni Video Understanding?,” arXiv preprint arXiv:2611.06083, 2026."
+  },
+  {
+    "id": "egointrospect",
+    "title": "EgoIntrospect: An Egocentric Dataset and Benchmark for User-Centric Internal State Reasoning",
+    "abstract": "EgoIntrospect is an egocentric dataset captured in user-driven scenarios with self-annotations that explicitly reveal users' interactive intentions with AI assistants. The benchmark evaluates how well multimodal models infer internal states from real-world first-person data.",
+    "authors": [
+      { "text": "Zixuan Wang, Chengzhi Liu, Ezra Tjitrahardja, Yuting Wang, Boris Pavlov, " },
+      { "text": "Fangfei Gou", "strong": true },
+      { "text": ", et al." }
+    ],
+    "venue": "Preprint '26",
+    "venueType": "preprint",
+    "tags": ["Egocentric AI", "Internal State", "Benchmark"],
+    "link": "https://arxiv.org/pdf/2605.17262",
+    "pdfUrl": "https://arxiv.org/pdf/2605.17262",
+    "citation": "Z. Wang, C. Liu, E. Tjitrahardja, et al., “EgoIntrospect: An Egocentric Dataset and Benchmark for User-Centric Internal State Reasoning,” arXiv preprint arXiv:2605.17262, 2026."
+  },
+  {
+    "id": "ecvl-router",
+    "title": "ECVL-ROUTER: Scenario-Aware Routing for Vision-Language Models",
+    "abstract": "ECVL-ROUTER dynamically selects edge or cloud vision-language models according to scenario-specific needs for latency, output quality, energy, and privacy. It routes more than 80% of queries to a small model with less than a 10% drop in problem-solving probability.",
+    "authors": [
+      { "text": "Xin Tang, Youfang Han, " },
+      { "text": "Fangfei Gou", "strong": true },
+      { "text": ", Wei Zhao, Xin Meng, Yang Yu, Jinguo Zhang, Yuanchun Shi, Yuntao Wang, and Tengxiang Zhang" }
+    ],
+    "venue": "Preprint '25",
+    "venueType": "preprint",
+    "tags": ["Vision-Language Models", "Model Routing", "Edge–Cloud"],
+    "link": "https://arxiv.org/pdf/2510.27256",
+    "pdfUrl": "https://arxiv.org/pdf/2510.27256",
+    "citation": "X. Tang, Y. Han, F. Gou, et al., “ECVL-ROUTER: Scenario-Aware Routing for Vision-Language Models,” arXiv preprint arXiv:2510.27256, 2025."
+  },
+  {
+    "id": "3d-magic",
+    "title": "3D-MAGIC: Expanding MAGIC Pointing to Stereoscopic Displays",
+    "authors": [
+      { "text": "Xingjian Tian, Lin Sheng, Xinyu Zhang, Xinyu Chen, " },
+      { "text": "Fangfei Gou", "strong": true },
+      { "text": ", et al." }
+    ],
+    "venue": "CHI EA '26",
+    "venueType": "conference",
+    "tags": ["3D Interaction", "Pointing", "Stereoscopic Displays"],
+    "link": "https://scholar.google.com/citations?view_op=view_citation&user=4AdmcM4AAAAJ&citation_for_view=4AdmcM4AAAAJ:roLk4NBRz8UC",
+    "citation": "X. Tian, L. Sheng, X. Zhang, X. Chen, F. Gou, et al., “3D-MAGIC: Expanding MAGIC Pointing to Stereoscopic Displays,” in CHI Conference Extended Abstracts, 2026."
+  }
+]
