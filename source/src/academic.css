@@ -52,3 +52,7 @@ body { font-size: 16px; line-height: 1.5; }
 
 .App .context-link { color: #3399cc; font-weight: inherit; text-decoration: none; }
 .App .context-link:hover, .App .context-link:focus-visible { color: #006699; text-decoration: underline; text-underline-offset: 3px; }
+.App .brand-wordmark { display: inline-flex; align-items: baseline; gap: 12px; color: var(--theme-text-color); font-family: 'Crimson Pro', Georgia, serif; font-size: 24px; font-weight: 600; line-height: 1.2; white-space: nowrap; }
+.App .brand-chinese { padding-left: 12px; border-left: 1px solid var(--theme-color-pale); font-family: 'Songti SC', 'STSong', serif; font-size: 16px; font-weight: 400; }
+.App .brand-button:focus-visible { outline: 2px solid var(--theme-color-border); outline-offset: 5px; }
+@media (max-width: 480px) { .App .brand-wordmark { font-size: 21px; } .App .brand-chinese { font-size: 14px; } }

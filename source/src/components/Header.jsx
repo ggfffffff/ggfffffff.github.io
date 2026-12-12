@@ -42,7 +42,7 @@ export default function Header() {
   return (
     <header style={{ "--nav-count": NAV.length }} className={`header-wrapper ${scrolled ? "is-scrolled" : ""} ${menuOpen ? "menu-open" : ""}`}><div className="header-container">
       <button className="header-name brand-button" onClick={() => window.scrollTo({ top: 0, behavior: "smooth" })}>
-        <img className="brand-logo" src={hero.brandLogo} alt={`${hero.name} logo`} />
+        <span className="brand-wordmark">{hero.name}<span className="brand-chinese" lang="zh-CN">芳菲</span></span>
       </button>
       <nav className={`header-nav ${menuOpen ? "show" : ""}`}>{NAV.map((item) => {
         const Icon = item.icon;
